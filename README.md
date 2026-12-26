@@ -5,6 +5,8 @@ GitHub Release Form Guide:
 - Pre-release:   Check "Set as a pre-release"
 -->
 
+<img width="2816" height="1408" alt="1798173182527" src="https://github.com/user-attachments/assets/5660ff1c-b9b8-409d-9f0a-39f83dfe724e" />
+
 # OrangeFox Recovery (Unofficial Beta) — Xiaomi Redmi A1 (`ice`)
 
 Unofficial **Beta** build of OrangeFox Recovery for the **Xiaomi Redmi A1 (`ice`)**, built and maintained by **malnarchy**.
