@@ -90,6 +90,7 @@ Unofficial **Beta** build of OrangeFox Recovery for the **Xiaomi Redmi A1 (`ice`
 ### Credits
 - **OrangeFox Recovery Project** team
 - **TWRP** team
-- thanks device tree for **boedhack99**
+- thanks device tree for [**boedhack99**](https://github.com/boedhack99)
 - Ported & maintained by **malnarchy**
-- device tree fox_12.1 **https://github.com/archmallll/device_xiaomi_ice-orfx.git**
+- device tree [**fox_12.1**](https://github.com/archmallll/device_xiaomi_ice-orfx.git)
+- tool build [**UWU-TEAM**](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder.git)
